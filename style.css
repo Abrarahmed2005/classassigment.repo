@@ -1,0 +1,35 @@
+h1{
+      font-family: "Pacifico", cursive;
+      text-align: center;
+      color: rgb(222, 62, 51);
+      text-shadow:  3px 3px 5px #000000;
+}
+p{
+     font-family: "Roboto", sans-serif;
+}
+.para1::first-letter{
+    font-size: 40px;
+    color: rgb(222, 62, 51);
+}
+.para2::first-letter{
+      color: rgb(222, 62, 51);
+      font-size: 40px;
+}
+.para3::first-letter{
+     color: rgb(222, 62, 51);
+      font-size: 40px;
+}
+.para3{
+    text-transform: uppercase;
+}
+.para4::first-letter{
+     color: rgb(222, 62, 51);
+      font-size: 40px;
+}
+.para5::first-letter{
+     color: rgb(222, 62, 51);
+      font-size: 40px;
+}
+.para5{
+    text-transform: capitalize;
+}
